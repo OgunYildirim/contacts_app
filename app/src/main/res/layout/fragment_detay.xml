@@ -16,8 +16,13 @@
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintHorizontal_bias="0.5"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/toolbarKayit">
+        app:layout_constraintTop_toBottomOf="@+id/toolbarDetay">
 
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/edittextkisiAdDetay"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Kişi Ad" />
     </com.google.android.material.textfield.TextInputLayout>
 
     <com.google.android.material.textfield.TextInputLayout
@@ -32,26 +37,12 @@
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@+id/textInputLayout">
 
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/edittextKisiTelDetay"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Kişi Tel" />
     </com.google.android.material.textfield.TextInputLayout>
-
-    <com.google.android.material.textfield.TextInputEditText
-        android:id="@+id/edittextKisiTel2"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:hint="Kişi Tel" />
-
-    <Button
-        android:id="@+id/buttonGuncell"
-        android:layout_width="0dp"
-        android:layout_height="wrap_content"
-        android:layout_marginStart="32dp"
-        android:layout_marginTop="400dp"
-        android:layout_marginEnd="32dp"
-        android:text="GÜNCELLE"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintHorizontal_bias="1.0"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/textInputLayout2" />
 
     <androidx.appcompat.widget.Toolbar
         android:id="@+id/toolbarDetay"
@@ -62,27 +53,19 @@
         android:theme="?attr/actionBarTheme"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent" />
+        app:layout_constraintTop_toTopOf="parent"
+        app:title="Kişi Detay" />
 
-    <com.google.android.material.textfield.TextInputEditText
-        android:id="@+id/edittextkisiAd"
-        android:layout_width="match_parent"
+    <Button
+        android:id="@+id/buttonGuncelle"
+        android:layout_width="0dp"
         android:layout_height="wrap_content"
-        android:layout_marginTop="161dp"
-        android:hint="Kişi Ad"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/toolbarDetay" />
-
-    <com.google.android.material.textfield.TextInputEditText
-        android:id="@+id/edittextKisiTel"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:hint="Kişi Tel"
+        android:layout_marginStart="32dp"
+        android:layout_marginEnd="32dp"
+        android:layout_marginBottom="100dp"
+        android:text="GÜNCELLE"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintHorizontal_bias="0.0"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent"
-        app:layout_constraintVertical_bias="0.454" />
+        app:layout_constraintHorizontal_bias="1.0"
+        app:layout_constraintStart_toStartOf="parent" />
 </androidx.constraintlayout.widget.ConstraintLayout>

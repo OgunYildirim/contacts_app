@@ -15,7 +15,8 @@
         android:theme="?attr/actionBarTheme"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent" />
+        app:layout_constraintTop_toTopOf="parent"
+        app:title="Kişi Kayıt" />
 
     <com.google.android.material.textfield.TextInputLayout
         android:id="@+id/textInputLayout"
@@ -30,7 +31,7 @@
         app:layout_constraintTop_toBottomOf="@+id/toolbarKayit">
 
         <com.google.android.material.textfield.TextInputEditText
-            android:id="@+id/edittextkisiAd"
+            android:id="@+id/edittextkisiAdKayit"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:hint="Kişi Ad" />
@@ -49,7 +50,7 @@
         app:layout_constraintTop_toBottomOf="@+id/textInputLayout">
 
         <com.google.android.material.textfield.TextInputEditText
-            android:id="@+id/edittextKisiTel"
+            android:id="@+id/edittextKisiTelKayit"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:hint="Kişi Tel" />
